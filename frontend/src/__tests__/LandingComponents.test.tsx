@@ -126,4 +126,9 @@ describe('Footer', () => {
     render(<Footer />);
     expect(screen.getByText(/© 2026 Our Love Map/)).toBeInTheDocument();
   });
+
+  it('should render company CNPJ', () => {
+    render(<Footer />);
+    expect(screen.getByText(/CNPJ 66\.201\.180\/0001-88/)).toBeInTheDocument();
+  });
 });

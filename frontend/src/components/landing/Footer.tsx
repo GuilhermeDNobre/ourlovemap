@@ -1,6 +1,9 @@
 import { Heart } from "lucide-react";
 import { LogoMark } from "../ui/LogoMark";
 
+const COMPANY_NAME = "66.201.180 GUILHERME DAMASCENO NOBRE";
+const COMPANY_CNPJ = "66.201.180/0001-88";
+
 export function Footer() {
   return (
     <footer className="bg-olm-dark pt-16 pb-10 text-dfg-2">
@@ -72,6 +75,9 @@ export function Footer() {
             className="inline mx-0.5"
           />{" "}
           pra vocês
+          <div className="mt-2">
+            {COMPANY_NAME} · CNPJ {COMPANY_CNPJ}
+          </div>
         </div>
       </div>
     </footer>
